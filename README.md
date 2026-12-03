@@ -1,2 +1,2 @@
 # cabinandpitchplanner
-This is the planner for a FHV project
+This is the planner for a FHV programming project
