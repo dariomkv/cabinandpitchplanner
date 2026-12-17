@@ -1,9 +1,24 @@
 #include <stdio.h>
 #include <stdlib.h>
 
-int main(void) {
-    /* Speicher reservieren, Testwuensche eintragen und ausgeben */
+typedef struct { /* Vorlage für den Trainingswunsch */
+    int team; /* Definition der Teams */
+    int priority; /* Definition der Priorität der Teams */
+    int time_slots; /* Definition der gewünschten Trainingszeit */
+    int half_pitches; /* Definition der Plätze; in Hälfte, da Teams nicht immer den ganzen Platz brauchen */
+    int scheduled; /* Ob der Wunsch akzeptiert wird oder nicht */
 
+} Request_t;
+
+int main(void) {
+
+    /* Speicher mit malloc reservieren, NULL prüfen, Testwünsche eintragen und ausgeben */
+
+    int num_request = 4;
+
+   Request_t *requests = malloc((size_t)num_requests * sizeof(Request_t))
+
+    
 
     /* Issue #6: Priorität je nach Team setzen (1 = Kampfmannschaft ... 4 = Nachwuchs) */
 
@@ -11,7 +26,7 @@ int main(void) {
     /* Issue #7: Wünsche nach Priorität sortieren */
 
 
-    /* Issue #8: Arrays für belegte Plätze und Kabinen pro Zeitslot anlegen */
+    /* Issue #8: Belegte Plätze und Kabinen pro Zeitslot anlegen */
 
 
     /* Issue #9: Wünsche durchgehen und vergeben, wenn Slot, Platz und Kabine passen */
@@ -19,8 +34,7 @@ int main(void) {
 
     /* Issue #10: Den fertigen Plan ausgeben */
 
-
-    /* Den Speicher mit free freigeben */
+    /* Den Speicher freigeben */
 
     return 0;
 }

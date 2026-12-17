@@ -1,0 +1,6 @@
+Requests /* Team, Priorität, Uhrzeit, halbe Plätze
+
+1 - Kampfmannschaft, 1, Montag/Mittwoch/Freitag 20:00, 2
+2 - Nachwuchs, 4, Dienstag/Donnerstag 18:30, 1
+3 - U 18, 3, Dienstag/Donnerstag/Freitag 18:30, 1
+4 - 1b, 2, Montag/Mittwoch/Donnerstag 20:00

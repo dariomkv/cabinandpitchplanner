@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="PlatzUndKabinenPlaner/PlatzUndKabinenPlaner.vcxproj" Id="1a4ccbeb-7128-403d-a9eb-f7f2f3ded103" />
+</Solution>
