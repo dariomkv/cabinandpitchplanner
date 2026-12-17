@@ -16,7 +16,7 @@ int main(void) {
 
     int num_request = 4;
 
-    Request_t* requests = malloc((size_t)num_request * sizeof(Request_t))
+    Request_t* requests = malloc((size_t)num_request * sizeof(Request_t));
 
 
 
